@@ -6,6 +6,7 @@
 // is the turn — "brush like someone's going to kiss you today" sounds
 // like generic advice until "Because I plan to" makes it a promise
 // from one specific person, left where the morning starts.
+// Gate reminder: output stays a single UTF-8 line within 140 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
